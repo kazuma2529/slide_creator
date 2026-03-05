@@ -1,0 +1,16 @@
+{
+  "name": "slide-creator",
+  "version": "1.0.0",
+  "description": "Branded Google Slides auto-generation skill for Cursor / Claude Code",
+  "main": "lib/render-engine.js",
+  "scripts": {
+    "generate": "node examples/sample-deck.js",
+    "auth": "node utils/auth-drive.js",
+    "upload": "node utils/upload-to-drive.js"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "open": "^10.1.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}
